@@ -24,7 +24,13 @@
   "tab_6_tab",
   "advance_scheme_account",
   "tab_10_tab",
-  "pos_role"
+  "pos_role",
+  "tab_11_tab",
+  "advance_limit",
+  "column_break_jpwu",
+  "refund_limit",
+  "tab_12_tab",
+  "doctype_wise_print_format"
  ],
  "fields": [
   {
@@ -52,9 +58,10 @@
   {
    "fieldname": "tounch_wise_sales_margin_tab",
    "fieldtype": "Tab Break",
-   "label": "Tounch Wise Sales Margin"
+   "label": "Tunch Wise Sales Margin"
   },
   {
+   "allow_bulk_edit": 1,
    "fieldname": "tounch_wise_margin",
    "fieldtype": "Table",
    "label": "Tounch Wise Margin",
@@ -124,13 +131,43 @@
    "fieldtype": "Table",
    "label": "POS Role",
    "options": "POS Role"
+  },
+  {
+   "fieldname": "tab_11_tab",
+   "fieldtype": "Tab Break",
+   "label": "Accounting Limit"
+  },
+  {
+   "fieldname": "advance_limit",
+   "fieldtype": "Currency",
+   "label": "Advance Limit"
+  },
+  {
+   "fieldname": "column_break_jpwu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "refund_limit",
+   "fieldtype": "Currency",
+   "label": "Refund Limit"
+  },
+  {
+   "fieldname": "tab_12_tab",
+   "fieldtype": "Tab Break",
+   "label": "Print Settings"
+  },
+  {
+   "fieldname": "doctype_wise_print_format",
+   "fieldtype": "Table",
+   "label": "Doctype Wise Print Format",
+   "options": "Doctype Wise Print Format"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "issingle": 1,
  "links": [],
- "modified": "2026-08-19 16:20:05.459180",
+ "modified": "2026-12-08 15:36:54.982955",
  "modified_by": "Administrator",
  "module": "Masters",
  "name": "PP Settings1",
@@ -151,8 +188,5 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": [],
- "track_changes": 1,
- "track_seen": 1,
- "track_views": 1
+ "states": []
 }

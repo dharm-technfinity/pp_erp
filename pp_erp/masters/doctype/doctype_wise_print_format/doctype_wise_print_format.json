@@ -1,0 +1,64 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-08 15:36:52.879329",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "doctype_name",
+  "print_format_name",
+  "is_for_button",
+  "button"
+ ],
+ "fields": [
+  {
+   "fieldname": "doctype_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Doctype Name",
+   "link_filters": "[[\"DocType\",\"istable\",\"=\",0]]",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "print_format_name",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Print Format Name",
+   "link_filters": "[[\"Print Format\",\"disabled\",\"=\",0]]",
+   "options": "Print Format"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_for_button",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Is For Button"
+  },
+  {
+   "depends_on": "eval:doc.is_for_button",
+   "fieldname": "button",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Button",
+   "mandatory_depends_on": "eval:doc.is_for_button",
+   "options": "\nVoucher Print\nPassbook Print"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 15:36:52.879329",
+ "modified_by": "Administrator",
+ "module": "Masters",
+ "name": "Doctype Wise Print Format",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

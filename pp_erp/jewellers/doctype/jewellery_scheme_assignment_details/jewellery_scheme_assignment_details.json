@@ -18,7 +18,8 @@
   "gold_rate",
   "gold_qty",
   "diffrence_rate",
-  "amount"
+  "amount",
+  "is_printed"
  ],
  "fields": [
   {
@@ -98,13 +99,20 @@
    "fieldname": "amount",
    "fieldtype": "Currency",
    "label": "Amount"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "is_printed",
+   "fieldtype": "Check",
+   "label": "Is Printed"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-08-19 16:15:18.493479",
+ "modified": "2026-12-08 15:36:54.360835",
  "modified_by": "Administrator",
  "module": "Jewellers",
  "name": "Jewellery Scheme Assignment Details",
