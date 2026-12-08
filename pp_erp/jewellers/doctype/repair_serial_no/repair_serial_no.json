@@ -1,0 +1,125 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-08 15:36:53.470100",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "serial_no",
+  "item_code",
+  "bom",
+  "column_break_jnld",
+  "source_warehouse",
+  "row_status",
+  "new_serial_no",
+  "purchase_receipt",
+  "section_break_wfcs",
+  "issue_date",
+  "issue_stock_entry",
+  "column_break_mqmu",
+  "receive_date",
+  "receive_stock_entry"
+ ],
+ "fields": [
+  {
+   "fieldname": "serial_no",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Serial No",
+   "options": "Serial No",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "serial_no.item_code",
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fetch_from": "serial_no.custom_bom",
+   "fieldname": "bom",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "BOM",
+   "options": "BOM"
+  },
+  {
+   "fieldname": "column_break_jnld",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "source_warehouse",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Source Warehouse",
+   "options": "Warehouse"
+  },
+  {
+   "fieldname": "row_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Row Status",
+   "options": "Pending\nIssued\nReceived"
+  },
+  {
+   "fieldname": "new_serial_no",
+   "fieldtype": "Link",
+   "label": "New Serial No",
+   "options": "Serial No"
+  },
+  {
+   "fieldname": "purchase_receipt",
+   "fieldtype": "Data",
+   "label": "Purchase Receipt"
+  },
+  {
+   "fieldname": "section_break_wfcs",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "issue_date",
+   "fieldtype": "Date",
+   "label": "Issue Date"
+  },
+  {
+   "fieldname": "issue_stock_entry",
+   "fieldtype": "Link",
+   "label": "Issue Stock Entry",
+   "options": "Stock Entry"
+  },
+  {
+   "fieldname": "column_break_mqmu",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "receive_date",
+   "fieldtype": "Date",
+   "label": "Receive Date"
+  },
+  {
+   "fieldname": "receive_stock_entry",
+   "fieldtype": "Link",
+   "label": "Receive Stock Entry",
+   "options": "Stock Entry"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-08 15:36:53.470100",
+ "modified_by": "Administrator",
+ "module": "Jewellers",
+ "name": "Repair Serial No",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

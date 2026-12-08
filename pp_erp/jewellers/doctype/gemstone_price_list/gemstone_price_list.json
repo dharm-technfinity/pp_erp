@@ -13,6 +13,8 @@
   "supplier",
   "currency",
   "stone_type",
+  "per_pc_per_carat",
+  "uom",
   "outright_rate"
  ],
  "fields": [
@@ -62,13 +64,25 @@
    "fieldname": "outright_rate",
    "fieldtype": "Float",
    "label": "Outright Rate"
+  },
+  {
+   "fieldname": "per_pc_per_carat",
+   "fieldtype": "Select",
+   "label": "Per Pc Per Carat",
+   "options": "Per Pc\nPer Carat"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "UOM",
+   "options": "UOM"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-08-19 16:16:17.494610",
+ "modified": "2026-12-08 15:36:54.202390",
  "modified_by": "Administrator",
  "module": "Jewellers",
  "name": "Gemstone Price List",
@@ -92,8 +106,5 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": [],
- "track_changes": 1,
- "track_seen": 1,
- "track_views": 1
+ "states": []
 }

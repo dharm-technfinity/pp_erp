@@ -1,0 +1,164 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "creation": "2026-12-08 15:36:53.857553",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_tyeo",
+  "posting_date",
+  "datetime",
+  "company",
+  "supplier",
+  "raw_material_type",
+  "branch",
+  "item_code",
+  "uom",
+  "qty_dr",
+  "qty_cr",
+  "pure_qty_dr",
+  "pure_qty_cr",
+  "voucher_type",
+  "voucher_name",
+  "against_stock_entry",
+  "balance",
+  "is_cancel",
+  "remarks"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_tyeo",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "posting_date",
+   "fieldtype": "Date",
+   "label": "Posting Date"
+  },
+  {
+   "fieldname": "datetime",
+   "fieldtype": "Datetime",
+   "label": "Datetime"
+  },
+  {
+   "fieldname": "company",
+   "fieldtype": "Link",
+   "label": "Company",
+   "options": "Company"
+  },
+  {
+   "fieldname": "supplier",
+   "fieldtype": "Link",
+   "label": "Supplier",
+   "options": "Supplier"
+  },
+  {
+   "fieldname": "raw_material_type",
+   "fieldtype": "Select",
+   "label": "Raw Material Type",
+   "options": "Metal\nGold\nSilver\nDiamond"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Link",
+   "label": "Branch",
+   "options": "Branch"
+  },
+  {
+   "fieldname": "item_code",
+   "fieldtype": "Link",
+   "label": "Item Code",
+   "options": "Item"
+  },
+  {
+   "fieldname": "uom",
+   "fieldtype": "Link",
+   "label": "UOM",
+   "options": "UOM"
+  },
+  {
+   "fieldname": "qty_dr",
+   "fieldtype": "Float",
+   "label": "Qty Dr"
+  },
+  {
+   "fieldname": "qty_cr",
+   "fieldtype": "Float",
+   "label": "Qty Cr"
+  },
+  {
+   "fieldname": "pure_qty_dr",
+   "fieldtype": "Float",
+   "label": "Pure Qty Dr"
+  },
+  {
+   "fieldname": "pure_qty_cr",
+   "fieldtype": "Float",
+   "label": "Pure Qty Cr"
+  },
+  {
+   "fieldname": "voucher_type",
+   "fieldtype": "Link",
+   "label": "Voucher Type",
+   "options": "DocType"
+  },
+  {
+   "fieldname": "voucher_name",
+   "fieldtype": "Dynamic Link",
+   "label": "Voucher Name",
+   "options": "voucher_type"
+  },
+  {
+   "fieldname": "against_stock_entry",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Against Stock Entry",
+   "options": "Stock Entry"
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Float",
+   "label": "Balance",
+   "options": "voucher_type"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_cancel",
+   "fieldtype": "Check",
+   "label": "Is Cancel"
+  },
+  {
+   "fieldname": "remarks",
+   "fieldtype": "Small Text",
+   "label": "Remarks"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-12-08 15:36:53.857553",
+ "modified_by": "Administrator",
+ "module": "Jewellers",
+ "name": "Job Work Ledger Entry",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

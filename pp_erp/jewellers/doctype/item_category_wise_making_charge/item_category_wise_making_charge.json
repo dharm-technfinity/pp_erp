@@ -3,10 +3,16 @@
  "allow_rename": 1,
  "creation": "2026-06-19 10:07:02.335319",
  "doctype": "DocType",
+ "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
   "item_category",
-  "making_rate"
+  "calculation_method",
+  "making_rate",
+  "making_",
+  "tounch",
+  "min_rate",
+  "max_rate"
  ],
  "fields": [
   {
@@ -18,13 +24,39 @@
    "fieldname": "making_rate",
    "fieldtype": "Data",
    "label": "Making Rate"
+  },
+  {
+   "fieldname": "calculation_method",
+   "fieldtype": "Select",
+   "label": "Calculation Method",
+   "options": "Percentage\nFixed Rate\nRange"
+  },
+  {
+   "fieldname": "making_",
+   "fieldtype": "Float",
+   "label": "Making %"
+  },
+  {
+   "fieldname": "tounch",
+   "fieldtype": "Float",
+   "label": "Tounch"
+  },
+  {
+   "fieldname": "min_rate",
+   "fieldtype": "Float",
+   "label": "Min Rate"
+  },
+  {
+   "fieldname": "max_rate",
+   "fieldtype": "Float",
+   "label": "Max Rate"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-08-19 16:43:10.316584",
+ "modified": "2026-12-08 15:36:54.074169",
  "modified_by": "Administrator",
  "module": "Jewellers",
  "name": "Item Category Wise Making Charge",
@@ -34,8 +66,5 @@
  "rows_threshold_for_grid_search": 20,
  "sort_field": "creation",
  "sort_order": "DESC",
- "states": [],
- "track_changes": 1,
- "track_seen": 1,
- "track_views": 1
+ "states": []
 }

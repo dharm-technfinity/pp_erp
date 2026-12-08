@@ -8,7 +8,8 @@
  "engine": "InnoDB",
  "field_order": [
   "section_break_semb",
-  "tounch",
+  "from_tounch",
+  "to_tounch",
   "margin"
  ],
  "fields": [
@@ -17,24 +18,29 @@
    "fieldtype": "Section Break"
   },
   {
-   "fieldname": "tounch",
-   "fieldtype": "Data",
-   "in_list_view": 1,
-   "label": "Tounch",
-   "unique": 1
-  },
-  {
    "fieldname": "margin",
    "fieldtype": "Percent",
    "in_list_view": 1,
    "label": "Margin (in %)"
+  },
+  {
+   "fieldname": "from_tounch",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "From Tunch"
+  },
+  {
+   "fieldname": "to_tounch",
+   "fieldtype": "Float",
+   "in_list_view": 1,
+   "label": "To Tunch"
   }
  ],
  "grid_page_length": 50,
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2026-08-19 16:13:03.288269",
+ "modified": "2026-12-08 15:36:54.526882",
  "modified_by": "Administrator",
  "module": "Jewellers",
  "name": "Tounch Wise Margin",
